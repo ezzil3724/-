@@ -1,0 +1,27 @@
+{
+  "name": {
+    "ar": "واجهة مدار",
+    "en": "Madar storefront"
+  },
+  "template": "sections/madar.jinja",
+  "settings": [
+    {
+      "type": "text",
+      "id": "headline",
+      "label": {
+        "ar": "العنوان",
+        "en": "Headline"
+      },
+      "default": "لكل حضورٍ أثرٌ من عطر"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": {
+        "ar": "الوصف",
+        "en": "Description"
+      },
+      "default": "طبقات من الأخشاب والزهور والحمضيات. اختر العطر الذي يشبهك."
+    }
+  ]
+}

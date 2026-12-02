@@ -1,0 +1,16 @@
+<div class="madar" dir="rtl">
+  <link rel="stylesheet" href="{{ 'madar-platform.css' | asset_url }}">
+  <section class="hero" aria-label="دار مدار">
+    <div class="intro">
+      <span class="tag">دار عطور</span>
+      <h1>{{ settings.headline or 'لكل حضورٍ أثرٌ من عطر' }}</h1>
+      <p>{{ settings.description or 'طبقات من الأخشاب والزهور والحمضيات. اختر العطر الذي يشبهك.' }}</p>
+      <a class="pill primary" href="{{ url_for('list_products') }}">اكتشف المجموعة</a>
+    </div>
+    <div class="hero-gallery" aria-hidden="true">
+      {% for tile in [1, 0, 2] %}
+        <div class="photo" style="background-image: url('{{ ('art-' ~ tile ~ '.svg') | asset_url }}')"></div>
+      {% endfor %}
+    </div>
+  </section>
+</div>

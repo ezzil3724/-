@@ -1,0 +1,25 @@
+{
+  "key": "783c2c28-15f9-489e-b389-a749b9dfb8df",
+  "title": {
+    "ar": "واجهة مدار",
+    "en": "Madar storefront"
+  },
+  "icon": "sicon-award-ribbon",
+  "path": "home.madar",
+  "fields": [
+    {
+      "type": "string",
+      "id": "headline",
+      "label": "عنوان الواجهة",
+      "multilanguage": true,
+      "format": "text"
+    },
+    {
+      "type": "string",
+      "id": "description",
+      "label": "وصف الواجهة",
+      "multilanguage": true,
+      "format": "text"
+    }
+  ]
+}

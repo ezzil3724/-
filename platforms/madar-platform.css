@@ -1,0 +1,14 @@
+.madar{--madar-ink:#211918;--madar-accent:#4b201f;overflow:hidden;color:var(--madar-ink);background:radial-gradient(ellipse at 96% 4%,#ecd8d1,transparent 24rem),#f2f1ef;font-family:Tahoma,Arial,sans-serif}
+.madar .hero{padding-top:clamp(42px,8vw,85px);overflow:hidden}
+.madar .intro{text-align:center;max-width:800px;margin-inline:auto;padding-inline:20px}
+.madar .intro h1{margin:12px 0;line-height:1.16;letter-spacing:-.035em;font-size:clamp(2.6rem,7vw,6.2rem);font-weight:800}
+.madar .intro p{margin:12px auto 22px;max-width:600px;font-size:clamp(1rem,2.3vw,1.4rem);line-height:1.65}
+.madar .pill,.madar .tag{display:inline-flex;align-items:center;padding:.62em 1.25em;border:1px solid #fff9;background:#fff9;border-radius:50px}
+.madar .pill.primary{background:var(--madar-accent);color:white}
+.madar .hero-gallery{display:flex;justify-content:center;align-items:center;gap:clamp(12px,3vw,42px);margin-top:32px;perspective:1000px}
+.madar .photo{flex:0 0 min(68vw,610px);aspect-ratio:1.2;border:8px solid #fff9;box-sizing:border-box;border-radius:30px;background:#e5d8d2 center / cover no-repeat}
+.madar .tile-0{background-image:url("./art-0.svg")}.madar .tile-1{background-image:url("./art-1.svg")}.madar .tile-2{background-image:url("./art-2.svg")}
+.madar .photo:nth-child(1){transform:translateY(45px) rotateY(-13deg) rotate(-3deg)}.madar .photo:nth-child(3){transform:translateY(45px) rotateY(13deg) rotate(3deg)}
+.madar .section{padding-block:clamp(30px,7vw,80px);scroll-margin-top:80px}
+.madar a:focus-visible{outline:3px solid #a15a50;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){.madar .intro{animation:madar-enter .65s both}@keyframes madar-enter{from{opacity:0;transform:translateY(12px)}}}
